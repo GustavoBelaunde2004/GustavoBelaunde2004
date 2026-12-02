@@ -1,6 +1,6 @@
 # Hi 👋 I'm Gustavo Belaunde
 
-I'm a software engineer studying Computer Science and Mathematics at Trinity University, graduating in May 2027.
+I'm a software engineer studying Computer Science with a minor in Mathematics at Trinity University, graduating in May 2027.
 
 ### About Me
 
